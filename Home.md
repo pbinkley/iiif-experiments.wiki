@@ -21,3 +21,9 @@ This will cause the manifest to be rendered with appropriate local links when te
   filename: my-new-manifest.json
 ```
 The filename should match the manifest file you created in the ```manifests``` directory. Note the two-space indentation of the ```filename``` line.
+
+## Validating Manifests
+
+For published manifests, use the [Presentation API Validator](https://iiif.io/api/presentation/validator/service/).
+
+When testing locally, you can start a local instance of the validator. Follow the instructions in the [README](https://github.com/IIIF/presentation-validator). You can specify a port by appending ```--port 8081``` to the startup command.
